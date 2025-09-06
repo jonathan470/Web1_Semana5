@@ -1,0 +1,103 @@
+/* BEM 
+BLOCK__ELEMENT--MODIFIER */
+/* /* Que es BEM?
+/* BEM (Block Element Modifier) es una metodología para nombrar clases CSS de manera que reflejen la estructura y el propósito de los componentes en una interfaz de usuario. */
+
+/* Como se define?
+/* Bloque (Block): Representa un componente independiente que tiene sentido por sí mismo. Ejemplo: .button, .header, .menu */
+/* Elemento (Element): Representa una parte del bloque que no tiene sentido por sí mismo. Se separa del bloque con dos guiones bajos (__). Ejemplo: .button__icon, .menu__item */
+/* Modificador (Modifier): Representa una variación o estado del bloque o elemento. Se separa con dos guiones medios (--). Ejemplo: .button--primary, .menu__item--active */
+/* ejemplo:
+.boton {}
+.boton__icono {} elemento
+.boton__icono--highlight {} modificador */
+
+/* Beneficios de usar BEM:
+/* Claridad: Los nombres de las clases son descriptivos y reflejan la estructura del componente.
+Mantenibilidad: Facilita la actualización y el mantenimiento del código CSS.
+Reutilización: Los bloques pueden ser reutilizados en diferentes partes del proyecto sin conflictos de estilos.
+Escalabilidad: Facilita la gestión de estilos en proyectos grandes y complejos. */ */
+
+* {
+    box-sizing:  border-box;
+    margin: 0;
+    padding: 0;
+}
+html,
+body {
+    height: 100%;
+}
+body.site {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Bloque layout */
+
+.layout {
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 10vh 1fr 10vh;
+}
+.layout__header {
+    background-color: #4CAF50;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16PX;
+}
+
+.layout__title {
+    margin: 0;
+    font-size: medium;
+}
+.layout__footer {
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 16PX;
+}
+.layout__footer-text {
+    margin: 0;
+}
+
+.layout__main {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    min-height: 0;
+}
+
+/* Bloque nav */
+
+.nav {
+    background-color: #f4f4f4;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow: auto;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 16px;
+
+}
+.nav__link:hover {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
+
+/* bloque content */
+
+.content {
+    background-color: #fff;
+    padding: 16px;
+    overflow: auto;
+    min-height: 0;
+}
